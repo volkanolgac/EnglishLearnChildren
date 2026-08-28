@@ -1,0 +1,8 @@
+{
+  "name": "English Learn Children",
+  "description": "Türkçe bilen çocuklar için Eğlenceli İngilizce ilk 100 Kelime",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
